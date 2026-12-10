@@ -1,0 +1,1294 @@
+# Copyright (C) 2026 easypayment
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Payment Gateway for Authorize.net for WooCommerce 1.0.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/payment-gateway-for-authorize-net-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-01-08T12:11:44+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: payment-gateway-for-authorize-net-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: payment-gateway-for-authorizenet-for-woocommerce.php
+msgid "Payment Gateway for Authorize.net for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: payment-gateway-for-authorizenet-for-woocommerce.php
+msgid "https://wordpress.org/plugins/payment-gateway-for-authorize-net-for-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: payment-gateway-for-authorizenet-for-woocommerce.php
+msgid "Accept secure credit card payments with Authorize.Net. Supports Subscriptions, Accept.js, Refunds, Saved Cards, and Checkout Blocks."
+msgstr ""
+
+#. Author of the plugin
+#: payment-gateway-for-authorizenet-for-woocommerce.php
+msgid "easypayment"
+msgstr ""
+
+#. Author URI of the plugin
+#: payment-gateway-for-authorizenet-for-woocommerce.php
+msgid "https://profiles.wordpress.org/easypayment/"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:8
+msgid "Return"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:9
+msgid "We’re sorry to see you go! 💔"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:11
+msgid "Close"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:15
+msgid "Can you please tell us why you’re deactivating the plugin? Your feedback helps us make it better."
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:19
+msgid "Temporary deactivation (troubleshooting)"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:23
+msgid "Compatibility issue"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:25
+msgid "Please describe what part of the layout or functionality was affected."
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:30
+msgid "Difficult to set up"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:32
+msgid "What part of the setup was confusing or unclear?"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:37
+msgid "Missing features"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:39
+msgid "Which features were you looking for?"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:44
+msgid "Other"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:46
+msgid "Please share why you’re deactivating the Authorize.Net plugin so we can make improvements."
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:58
+msgid "Your privacy is important to us. No personal data is collected with this form—just your valuable feedback and basic system information (such as WordPress and plugin versions) to help us improve our plugin."
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:63
+msgid "Visit our support page for assistance"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:63
+msgid "Get Support"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:65
+msgid "Send & Deactivate"
+msgstr ""
+
+#: feedback/deactivation-feedback-form.php:67
+msgid "I rather wouldn't say"
+msgstr ""
+
+#: includes/class-api-handler.php:255
+msgid "Transaction failed with no response code."
+msgstr ""
+
+#: includes/class-api-handler.php:302
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:432
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:456
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:984
+msgid "Transaction failed."
+msgstr ""
+
+#. translators: 1: error code, 2: error message
+#: includes/class-api-handler.php:308
+msgid "Error %1$s: %2$s"
+msgstr ""
+
+#: includes/class-api-handler.php:342
+msgid "Payment authorized but not captured. To capture it, use “Capture Authorized Payment” from the Order actions dropdown."
+msgstr ""
+
+#: includes/class-api-handler.php:431
+#: includes/class-api-handler.php:520
+#: includes/class-api-handler.php:559
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:249
+msgid "Missing transaction ID."
+msgstr ""
+
+#: includes/class-api-handler.php:467
+msgid "API connection error: "
+msgstr ""
+
+#. translators: %d is the HTTP response code returned from the API request.
+#: includes/class-api-handler.php:473
+msgid "Invalid HTTP response code: %d"
+msgstr ""
+
+#: includes/class-api-handler.php:479
+msgid "Failed to parse XML response"
+msgstr ""
+
+#: includes/class-api-handler.php:487
+msgid "Unknown API error"
+msgstr ""
+
+#. translators: %1$s is the API error message, %2$s is the API error code.
+#: includes/class-api-handler.php:489
+msgid "API error: %1$s (Code: %2$s)"
+msgstr ""
+
+#: includes/class-api-handler.php:492
+msgid "Void transaction failed"
+msgstr ""
+
+#. translators: %1$s is the error message, %2$s is the error code returned by the API.
+#: includes/class-api-handler.php:495
+msgid "Void failed: %1$s (Error code: %2$s)"
+msgstr ""
+
+#. translators: %1$s is the void transaction ID, %2$s is the authorization code.
+#: includes/class-api-handler.php:504
+msgid "Authorized payment voided successfully. Transaction ID: %1$s, Auth Code: %2$s. This payment was voided before settlement."
+msgstr ""
+
+#. translators: %s is the error message returned when voiding the payment fails.
+#: includes/class-api-handler.php:511
+msgid "Void failed: %s"
+msgstr ""
+
+#: includes/class-api-handler.php:539
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:244
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:389
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:480
+msgid "Invalid order."
+msgstr ""
+
+#: includes/class-api-handler.php:544
+msgid "Refund/Void failed: "
+msgstr ""
+
+#: includes/class-api-handler.php:621
+msgid "Refund failed with no response code."
+msgstr ""
+
+#: includes/class-api-handler.php:626
+msgid "Refund failed."
+msgstr ""
+
+#. translators: %1$s is the refund transaction ID, %2$s is the refunded amount.
+#: includes/class-api-handler.php:633
+msgid "Authorize.Net refund processed. Refund ID: %1$s, Amount: %2$s"
+msgstr ""
+
+#: includes/class-api-handler.php:797
+msgid "Missing API credentials."
+msgstr ""
+
+#: includes/class-api-handler.php:838
+msgid "Unknown error from Authorize.Net."
+msgstr ""
+
+#: includes/class-api-handler.php:928
+msgid "Unknown error."
+msgstr ""
+
+#: includes/class-api-handler.php:950
+msgid "Saved payment method is missing or invalid."
+msgstr ""
+
+#: includes/class-api-handler.php:1022
+msgid "Invalid response from Authorize.Net"
+msgstr ""
+
+#: includes/class-api-handler.php:1027
+msgid "Payment profile creation failed"
+msgstr ""
+
+#: includes/class-api-handler.php:1032
+msgid "Missing payment profile ID in response"
+msgstr ""
+
+#: includes/class-api-handler.php:1049
+msgid "User ID is required for customer profiles"
+msgstr ""
+
+#: includes/class-api-handler.php:1072
+msgid "Failed to create customer profile"
+msgstr ""
+
+#: includes/class-api-handler.php:1123
+msgid "Invalid user ID."
+msgstr ""
+
+#: includes/class-api-handler.php:1181
+msgid "Customer profile already exists but could not retrieve profile ID."
+msgstr ""
+
+#: includes/class-api-handler.php:1184
+msgid "Failed to create customer profile."
+msgstr ""
+
+#: includes/class-api-handler.php:1195
+msgid "Failed to create customer profile - missing profile ID in response."
+msgstr ""
+
+#: includes/class-api-handler.php:1221
+msgid "Failed to create payment profile."
+msgstr ""
+
+#: includes/class-api-handler.php:1229
+msgid "Failed to retrieve payment profile ID."
+msgstr ""
+
+#. translators: Exception message shown when saving the payment token fails.
+#: includes/class-api-handler.php:1256
+msgid "Failed to save payment token."
+msgstr ""
+
+#: includes/class-api-handler.php:1281
+msgid "Capture failed."
+msgstr ""
+
+#: includes/class-api-handler.php:1295
+msgid "Payment failed: missing transaction ID"
+msgstr ""
+
+#. translators: %1$s is the authorized transaction ID.
+#: includes/class-api-handler.php:1304
+msgid "Payment authorized. Transaction ID: %1$s. Capture this payment in WooCommerce when ready."
+msgstr ""
+
+#. translators: %1$s is the transaction ID.
+#: includes/class-api-handler.php:1309
+msgid "Payment completed. Transaction ID: %1$s"
+msgstr ""
+
+#: includes/class-api-handler.php:1371
+msgid "Unknown error during webhook registration."
+msgstr ""
+
+#: includes/class-api-handler.php:1423
+msgid "Customer profile validation failed"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:35
+msgid "Authorize.Net eCheck (ACH) - By Easy Payment"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:49
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:103
+msgid "eCheck (ACH)"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:50
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:110
+msgid "Pay securely using your bank account."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:81
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:84
+#: includes/class-easy-payment-authorizenet-gateway.php:306
+#: includes/class-easy-payment-authorizenet-gateway.php:310
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:242
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:245
+msgid "Return to payments"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:95
+msgid "Enable/Disable"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:97
+msgid "Enable Authorize.Net eCheck (ACH)"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:101
+#: includes/class-easy-payment-authorizenet-gateway.php:655
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:112
+msgid "Title"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:105
+msgid "This controls the title shown at checkout."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:108
+#: includes/class-easy-payment-authorizenet-gateway.php:662
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:119
+msgid "Description"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:113
+#: includes/class-easy-payment-authorizenet-gateway.php:710
+msgid "Additional Settings"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:118
+#: includes/class-easy-payment-authorizenet-gateway.php:721
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:144
+msgid "Transaction Type"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:120
+msgid "Select how eCheck payments should be processed."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:123
+msgid "Authorize & Capture (Sale)"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:124
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:150
+msgid "Authorize Only"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:129
+msgid "Order Status After Payment"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:131
+msgid "Recommended: keep orders on-hold until ACH settlement is confirmed."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:137
+msgid "Webhook Success Status"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:139
+msgid "When a capture webhook is received for an eCheck transaction, update the order to this status. For ACH, you may prefer to keep it on-hold."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:145
+msgid "Allowed Bank Account Types"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:148
+msgid "Select which bank account types are allowed."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:151
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:187
+#: assets/js/blocks-authorizenet.js:288
+#: assets/js/blocks/authorizenet-echeck.js:118
+msgid "Checking"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:152
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:188
+#: assets/js/blocks-authorizenet.js:289
+#: assets/js/blocks/authorizenet-echeck.js:119
+msgid "Savings"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:153
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:189
+msgid "Business Checking"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:158
+msgid "Account Holder Name"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:160
+msgid "Choose which name should be used as the default account holder name."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:163
+msgid "Billing First & Last Name"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:164
+msgid "Billing Company Name"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:169
+msgid "Statement Descriptor"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:171
+msgid "Optional. Used as the transaction description (trimmed to 255 chars)."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:176
+#: includes/class-easy-payment-authorizenet-gateway.php:749
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:229
+msgid "Debug Mode"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:178
+#: includes/class-easy-payment-authorizenet-gateway.php:751
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:231
+msgid "Enable logging"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:180
+#: includes/class-easy-payment-authorizenet-gateway.php:753
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:233
+msgid "View logs in WooCommerce → Status → Logs"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:261
+msgid "This eCheck transaction is already settled. Automatic refunds are not supported because bank account details are not stored. Please issue the refund from your Authorize.Net Merchant Interface."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:270
+msgid "This eCheck transaction is not settled yet. Only a full void is possible before settlement."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:322
+msgid "Where can I find my routing and account number?"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:327
+msgid "Routing and account number on a check"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:333
+#: assets/js/blocks/authorizenet-echeck.js:93
+msgid "Name on Account"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:346
+#: assets/js/blocks/authorizenet-echeck.js:101
+msgid "Routing Number"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:356
+msgid "9 digits"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:360
+#: assets/js/blocks/authorizenet-echeck.js:107
+msgid "Account Number"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:374
+#: assets/js/blocks/authorizenet-echeck.js:114
+msgid "Account Type"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:423
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:365
+msgid "Security verification failed. Please refresh the page and try again."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:436
+msgid "Please enter valid bank details."
+msgstr ""
+
+#. translators: %s is a currency code like USD.
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:454
+msgid "eCheck (ACH) is available for %s only."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:475
+msgid "Payment error: unable to tokenize bank details. Please try again."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:530
+msgid "eCheck payment initiated. Awaiting settlement/confirmation."
+msgstr ""
+
+#. translators: 1: gateway title, 2: store currency, 3: allowed currencies
+#: includes/class-easy-payment-authorizenet-echeck-gateway.php:611
+#: includes/class-easy-payment-authorizenet-gateway.php:1654
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:1106
+msgid "%1$s is enabled but your store currency is %2$s. This payment method will be hidden unless currency is one of: %3$s."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:39
+msgid "Authorize.Net - By Easy Payment"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:41
+msgid "Authorize.Net Credit Card - By Easy Payment"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:43
+msgid "Securely accept credit cards using Authorize.Net."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:68
+#: includes/class-easy-payment-authorizenet-gateway.php:659
+msgid "Credit / Debit Card"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:69
+#: includes/class-easy-payment-authorizenet-gateway.php:667
+msgid "Pay securely using your credit card."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:132
+msgctxt "Name of credit card"
+msgid "Visa"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:133
+msgctxt "Name of credit card"
+msgid "Mastercard"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:134
+msgctxt "Name of credit card"
+msgid "Maestro"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:135
+msgctxt "Name of credit card"
+msgid "American Express"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:136
+msgctxt "Name of credit card"
+msgid "Discover"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:137
+msgctxt "Name of credit card"
+msgid "JCB"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:138
+msgctxt "Name of credit card"
+msgid "Elo"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:139
+msgctxt "Name of credit card"
+msgid "Hiper"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:140
+msgctxt "Name of credit card"
+msgid "Diners Club"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:234
+msgid "Please enter the API Login ID, Transaction Key, and Signature Key for Authorize.Net in the selected environment."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:251
+msgid "The Authorize.Net API Login ID and Transaction Key you entered are invalid. Ensure you are using the correct credentials for the selected environment."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:426
+msgid "Please enter API Login ID, Transaction Key, and Signature Key for the selected environment."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:441
+msgid "Authorize.Net credentials are invalid for the selected environment. Please re-check API Login ID & Transaction Key."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:493
+msgid "Subscription renewal failed: no saved payment method available."
+msgstr ""
+
+#. translators: %1$s is the error message returned during subscription renewal failure.
+#: includes/class-easy-payment-authorizenet-gateway.php:500
+msgid "Subscription renewal payment failed: %1$s"
+msgstr ""
+
+#. translators: 1: Card type (e.g., VISA), 2: Last 4 digits of the card.
+#: includes/class-easy-payment-authorizenet-gateway.php:511
+msgid "Saved Card (%1$s ending in %2$s)"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:573
+msgid "For Business Owners"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:576
+msgid "Sign up your business to start accepting payments with Authorize.Net."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:582
+msgid "Sign up with Authorize.Net"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:583
+msgid "Sign Up with Authorize.Net"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:592
+msgid "For Developers"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:595
+msgid "Share this referral link with your client for easy sign-up."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:607
+msgid "Copy Link"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:612
+msgid "This referral link ensures your client's Authorize.Net account is automatically linked to this plugin."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:625
+msgid "Create an Authorize.Net Account (Optional) – For new Authorize.Net users only."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:633
+msgid "Connect Your Authorize.Net Account – Enter your API credentials."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:638
+msgid "Environment"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:640
+msgid "Select whether to use Sandbox (test mode) or Live (production)."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:643
+msgid "Sandbox (Test Mode)"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:644
+msgid "Live (Production)"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:649
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:105
+msgid "Enable / Disable"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:651
+msgid "Enable Authorize.net"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:657
+msgid "This controls the payment method title displayed during checkout."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:665
+msgid "This controls the text shown below the title during checkout."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:670
+msgid "Sandbox API Login ID"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:672
+msgid "Get from <a href=\"https://sandbox.authorize.net/\" target=\"_blank\">sandbox.authorize.net</a> → <code>Account → Settings → Security Settings → API Credentials & Keys</code>."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:680
+msgid "Sandbox Transaction Key"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:685
+msgid "Sandbox Signature Key"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:690
+msgid "Live API Login ID"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:692
+msgid "Get from <a href=\"https://account.authorize.net/\" target=\"_blank\">account.authorize.net</a> → <code>Account → Settings → Security Settings → API Credentials & Keys</code>."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:700
+msgid "Live Transaction Key"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:705
+msgid "Live Signature Key"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:715
+msgid "Tokenization"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:717
+msgid "Enable customers to save cards for future purchases."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:723
+msgid "Choose whether to authorize only or to authorize and capture the payment immediately."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:727
+msgid "Authorize Only — capture manually later"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:728
+msgid "Authorize & Capture — charge immediately"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:732
+msgid "Accepted Card Logos"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:736
+msgid "Controls which card logos appear on the checkout form (visual only)."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:776
+msgctxt "Important"
+msgid "Card number"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:795
+msgctxt "Important"
+msgid "Expiration date"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:807
+msgid "MM / YY"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:814
+msgctxt "Important"
+msgid "Security code"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:827
+msgid "CVV"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:895
+msgid "Saving a payment method is required for subscription purchases."
+msgstr ""
+
+#. translators: %s is the credit card type (e.g., AMEX, VISA).
+#: includes/class-easy-payment-authorizenet-gateway.php:925
+msgid "%s cards are not accepted. Please use a different payment method."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:944
+msgid "Invalid saved payment method selected."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:974
+msgid "Missing or invalid card token. Please try again."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1163
+msgid "Missing token or user information for saving payment method."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1192
+msgid "Failed to retrieve saved payment method."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1237
+msgid "You must be logged in to add a payment method."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1241
+msgid "Missing payment token. Please try again."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1242
+msgid "Missing card last 4 digits."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1243
+msgid "Missing card type."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1244
+msgid "Missing card expiration date."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1261
+msgid "Invalid card expiration date format. Use MM/YY."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1348
+msgid "No authorized transaction found to capture."
+msgstr ""
+
+#. translators: 1: Transaction ID, 2: Authorization code.
+#: includes/class-easy-payment-authorizenet-gateway.php:1361
+msgid "Authorized payment captured successfully. Transaction ID: %1$s, Auth Code: %2$s."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1370
+msgid "Capture failed: "
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/class-easy-payment-authorizenet-gateway.php:1475
+msgid "Thank you for using %s 💕"
+msgstr ""
+
+#. translators: %1$s: URL to the plugin review page
+#: includes/class-easy-payment-authorizenet-gateway.php:1484
+msgid "If you have a moment, we’d love it if you could leave us a <b><a target=\"_blank\" href=\"%1$s\">quick review</a>.</b> It motivates us and helps us keep improving. 💫 <br>Have feature ideas? Include them in your review — your feedback shapes our roadmap, and we love turning your ideas into reality."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1503
+msgid "Write Review"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1506
+msgid "Done!"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1510
+msgid "Remind me later"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-gateway.php:1513
+msgid "Hide"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:32
+msgid "Authorize.Net Google Pay - By Easy Payment"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:34
+msgid "Pay with Google Pay"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:73
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:115
+#: payment-gateway-for-authorizenet-for-woocommerce.php:140
+msgid "Google Pay"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:74
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:122
+msgid "Pay securely using Google Pay."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:107
+msgid "Enable Authorize.Net Google Pay"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:108
+msgid "Google Pay requires your Authorize.Net Payment Gateway ID."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:114
+msgid "Title shown at checkout."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:121
+msgid "Description shown at checkout."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:125
+msgid "Google Pay Settings"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:130
+msgid "Payment Gateway ID"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:132
+msgid "Authorize.Net Payment Gateway ID (used as gatewayMerchantId in Google Pay)."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:137
+msgid "Merchant Name"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:139
+msgid "Displayed inside the Google Pay sheet."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:146
+msgid "Choose how transactions should be processed."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:149
+msgid "Authorize & Capture"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:155
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:579
+msgid "Express Checkout"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:160
+msgid "Show Express Button On"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:166
+msgid "Cart page"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:167
+msgid "Checkout page (top)"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:170
+msgid "Select where the Google Pay Express button should appear."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:173
+msgid "Button Label"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:177
+msgid "Plain"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:178
+msgid "Buy"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:179
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:180
+msgid "Donate"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:181
+msgid "Book"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:182
+msgid "Order"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:183
+msgid "Pay"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:184
+msgid "Subscribe"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:189
+msgid "Button Color"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:193
+msgid "Black"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:194
+msgid "White"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:198
+msgid "Button Shape"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:202
+msgid "Rect"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:203
+msgid "Pill"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:207
+msgid "Button Width"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:211
+msgid "Full width"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:212
+msgid "Auto"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:217
+msgid "Button Height (px)"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:353
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:535
+msgid "Google Pay is not available on this device or browser."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:354
+msgid "Google Pay payment could not be started. Please try again."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:370
+msgid "Google Pay is available only for USD transactions."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:378
+msgid "Please complete Google Pay authorization."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:410
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:843
+msgid "Missing Google Pay token."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:428
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:975
+msgid "Google Pay payment failed."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:461
+msgid "Google Pay payment successful (Authorize.Net)."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:536
+msgid "Google Pay Express could not be started. Please try again."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:588
+msgid "Or continue below"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:621
+msgctxt "Important"
+msgid "Or"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:690
+msgid "Customer"
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:738
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:826
+msgid "Security verification failed."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:742
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:830
+msgid "Cart not available."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:746
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:834
+msgid "Cart is empty."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:884
+msgid "Unable to create order."
+msgstr ""
+
+#: includes/class-easy-payment-authorizenet-googlepay-gateway.php:988
+msgid "Google Pay Express payment successful (Authorize.Net)."
+msgstr ""
+
+#. translators: 1: transaction ID, 2: captured amount
+#: includes/class-webhook-handler.php:145
+msgid "Payment captured by Authorize.Net. Transaction ID: %1$s. Amount: %2$s"
+msgstr ""
+
+#. translators: 1: transaction ID, 2: captured amount
+#: includes/class-webhook-handler.php:158
+msgid "Partial payment captured by Authorize.Net. Transaction ID: %1$s. Amount: %2$s"
+msgstr ""
+
+#. translators: 1: transaction ID, 2: voided amount
+#: includes/class-webhook-handler.php:202
+msgid "Payment voided by Authorize.Net. Transaction ID: %1$s. Amount: %2$s"
+msgstr ""
+
+#. translators: 1: transaction ID, 2: voided amount
+#: includes/class-webhook-handler.php:215
+msgid "Partial payment voided by Authorize.Net. Transaction ID: %1$s. Amount: %2$s"
+msgstr ""
+
+#. translators: 1: transaction ID, 2: refunded amount
+#: includes/class-webhook-handler.php:262
+msgid "Order refunded by Authorize.Net. Transaction ID: %1$s. Amount: %2$s"
+msgstr ""
+
+#. translators: 1: transaction ID, 2: refunded amount
+#: includes/class-webhook-handler.php:274
+msgid "Partial refund processed by Authorize.Net. Transaction ID: %1$s. Amount: %2$s"
+msgstr ""
+
+#: includes/compatibility/class-block-support.php:212
+msgid "Authorize.Net payment method"
+msgstr ""
+
+#: includes/compatibility/class-block-support.php:257
+msgid "Authorize.Net eCheck payment method"
+msgstr ""
+
+#: includes/compatibility/class-block-support.php:300
+msgid "Authorize.Net Google Pay payment method"
+msgstr ""
+
+#: includes/compatibility/class-block-support.php:309
+msgid "Google Pay tokenization failed. Please try again."
+msgstr ""
+
+#: includes/compatibility/class-block-support.php:310
+msgid "Google Pay is not available on this device/browser."
+msgstr ""
+
+#: includes/compatibility/class-preorders-compat.php:17
+msgid "Pre-Order payment token missing."
+msgstr ""
+
+#: includes/compatibility/class-preorders-compat.php:23
+msgid "Pre-Order payment failed: "
+msgstr ""
+
+#: payment-gateway-for-authorizenet-for-woocommerce-admin.php:38
+msgid "Invalid request method."
+msgstr ""
+
+#: payment-gateway-for-authorizenet-for-woocommerce.php:74
+msgid "Capture Authorized Payment"
+msgstr ""
+
+#: payment-gateway-for-authorizenet-for-woocommerce.php:125
+msgid "Authorize.Net Connection"
+msgstr ""
+
+#: payment-gateway-for-authorizenet-for-woocommerce.php:130
+msgid "Credit Card"
+msgstr ""
+
+#: payment-gateway-for-authorizenet-for-woocommerce.php:135
+msgid "Echeck (ACH)"
+msgstr ""
+
+#: payment-gateway-for-authorizenet-for-woocommerce.php:145
+msgid "Support"
+msgstr ""
+
+#: payment-gateway-for-authorizenet-for-woocommerce.php:180
+msgid "Settings"
+msgstr ""
+
+#: payment-gateway-for-authorizenet-for-woocommerce.php:191
+msgid "Community Support"
+msgstr ""
+
+#: payment-gateway-for-authorizenet-for-woocommerce.php:192
+msgid "Rate this Plugin"
+msgstr ""
+
+#: assets/js/acceptjs-echeck-handler.js:47
+#: assets/js/blocks-authorizenet.js:229
+#: assets/js/blocks/authorizenet-echeck.js:39
+msgid "Please fill in all bank details."
+msgstr ""
+
+#: assets/js/acceptjs-echeck-handler.js:53
+msgid "Please enter a valid routing number."
+msgstr ""
+
+#: assets/js/acceptjs-echeck-handler.js:57
+msgid "Please enter a valid account number."
+msgstr ""
+
+#: assets/js/acceptjs-echeck-handler.js:123
+#: assets/js/acceptjs-echeck-handler.js:135
+#: assets/js/blocks-authorizenet.js:234
+#: assets/js/blocks/authorizenet-echeck.js:46
+msgid "Payment tokenization failed."
+msgstr ""
+
+#: assets/js/acceptjs-handler.js:181
+msgid "Please fill in all card details."
+msgstr ""
+
+#: assets/js/acceptjs-handler.js:187
+msgid "Enter a valid expiration date (MM/YY)."
+msgstr ""
+
+#: assets/js/acceptjs-handler.js:194
+msgid "Enter a valid security code."
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:124
+#: assets/js/blocks/authorizenet-card.js:52
+msgid "Please check your card details and try again."
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:147
+#: assets/js/blocks-authorizenet.js:249
+#: assets/js/blocks-authorizenet.js:390
+#: assets/js/blocks/authorizenet-card.js:76
+#: assets/js/blocks/authorizenet-echeck.js:63
+#: assets/js/blocks/authorizenet-googlepay.js:120
+msgid "Payment processing failed. Please try again."
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:164
+#: assets/js/blocks/authorizenet-card.js:105
+msgid "Card number"
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:178
+#: assets/js/blocks/authorizenet-card.js:119
+msgid "Expiration date"
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:192
+#: assets/js/blocks/authorizenet-card.js:133
+msgid "Security code"
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:266
+msgid "Name on account"
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:272
+msgid "Routing number"
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:278
+msgid "Account number"
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:284
+msgid "Account type"
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:290
+#: assets/js/blocks/authorizenet-echeck.js:120
+msgid "Business checking"
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:314
+#: assets/js/blocks/authorizenet-googlepay.js:33
+msgid "Google Pay is not configured. Please contact the store owner."
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:317
+#: assets/js/blocks/authorizenet-googlepay.js:39
+msgid "Google Pay unavailable."
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:339
+#: assets/js/blocks/authorizenet-googlepay.js:64
+msgid "Google Pay not available."
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:375
+#: assets/js/blocks/authorizenet-googlepay.js:102
+msgid "Google Pay token missing."
+msgstr ""
+
+#: assets/js/blocks-authorizenet.js:403
+#: assets/js/blocks/authorizenet-googlepay.js:147
+msgid "You will be prompted to approve the payment in Google Pay."
+msgstr ""

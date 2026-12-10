@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 28" role="img" aria-label="Google Pay">
+  <title>Google Pay</title>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">
+    <text x="0" y="20">
+      <tspan fill="#4285F4">G</tspan><tspan fill="#DB4437">o</tspan><tspan fill="#F4B400">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#0F9D58">l</tspan><tspan fill="#DB4437">e</tspan>
+      <tspan fill="#000000"> Pay</tspan>
+    </text>
+  </g>
+</svg>
